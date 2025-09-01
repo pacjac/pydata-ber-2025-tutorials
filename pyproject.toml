@@ -1,0 +1,14 @@
+[project]
+name = "pydata2025"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pymc>=5.25.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "packages/state-space-modelling",
+]
